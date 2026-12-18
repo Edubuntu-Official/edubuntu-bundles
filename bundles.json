@@ -1,0 +1,192 @@
+{
+  "version": 1,
+  "source": "Edubuntu Official Default Bundles",
+  "categories": [
+    {
+      "id": "levels",
+      "title": "Education Levels",
+      "description": "Snap-first learning packs tailored to each grade level.",
+      "collapsed": false,
+      "bundles": [
+        {
+          "id": "preschool",
+          "title": "Preschool",
+          "icon": "🧸",
+          "audience": "Ages 3–5",
+          "description": "Early learning games, puzzles & drawing with GCompris, Potato Guy & Tux Paint",
+          "snaps": [
+            { "name": "gcompris" },
+            { "name": "ktuberling" }
+          ],
+          "apt": ["tuxpaint"]
+        },
+        {
+          "id": "primary",
+          "title": "Elementary",
+          "icon": "🎒",
+          "audience": "Ages 6–11",
+          "description": "Core primary math, spelling, fractions & writing with GCompris, Kanagram, KBruch & LibreOffice",
+          "snaps": [
+            { "name": "gcompris" },
+            { "name": "kanagram" },
+            { "name": "khangman" },
+            { "name": "kbruch" },
+            { "name": "libreoffice" }
+          ],
+          "apt": []
+        },
+        {
+          "id": "secondary",
+          "title": "High School",
+          "icon": "📐",
+          "audience": "Ages 12–18",
+          "description": "Chemistry, graphing, geometry, geography & essays with Kalzium, KmPlot, Kig, Marble & LibreOffice",
+          "snaps": [
+            { "name": "kalzium" },
+            { "name": "kmplot" },
+            { "name": "kig" },
+            { "name": "marble" },
+            { "name": "kwordquiz" },
+            { "name": "libreoffice" }
+          ],
+          "apt": []
+        },
+        {
+          "id": "tertiary",
+          "title": "University",
+          "icon": "🎓",
+          "audience": "Higher Ed",
+          "description": "Numerical analysis, data plotting, citations & notes with Octave, LabPlot, Zotero & Obsidian",
+          "snaps": [
+            { "name": "octave" },
+            { "name": "labplot" },
+            { "name": "zotero-snap" },
+            { "name": "obsidian", "classic": true },
+            { "name": "libreoffice" }
+          ],
+          "apt": []
+        }
+      ]
+    },
+    {
+      "id": "disciplines",
+      "title": "Subjects & Disciplines",
+      "description": "Mix and match specialized classroom suites by subject area.",
+      "collapsed": false,
+      "bundles": [
+        {
+          "id": "sciences",
+          "title": "Sciences & Astronomy",
+          "icon": "🔬",
+          "audience": "STEM",
+          "description": "Periodic table, night sky planetarium, data analysis & globe with Kalzium, KStars, LabPlot & Marble",
+          "snaps": [
+            { "name": "kalzium" },
+            { "name": "kstars" },
+            { "name": "labplot" },
+            { "name": "marble" }
+          ],
+          "apt": []
+        },
+        {
+          "id": "engineering",
+          "title": "Engineering & Maker",
+          "icon": "⚙️",
+          "audience": "CAD & Robotics",
+          "description": "Electronics schematics, 3D CAD & microcontrollers with KiCad, FreeCAD, OpenSCAD & Arduino",
+          "snaps": [
+            { "name": "kicad" },
+            { "name": "freecad" },
+            { "name": "openscad" },
+            { "name": "arduino" }
+          ],
+          "apt": []
+        },
+        {
+          "id": "coding",
+          "title": "Coding & CS",
+          "icon": "💻",
+          "audience": "Programming",
+          "description": "Beginner-friendly Python IDE & industry code editor with Thonny and Visual Studio Code",
+          "snaps": [
+            { "name": "thonny" },
+            { "name": "code", "classic": true }
+          ],
+          "apt": []
+        },
+        {
+          "id": "art",
+          "title": "Art & Design",
+          "icon": "🎨",
+          "audience": "Creative",
+          "description": "Photo editing, vector art, digital painting & 3D modeling with GIMP, Inkscape, Krita & Blender",
+          "snaps": [
+            { "name": "gimp" },
+            { "name": "inkscape" },
+            { "name": "krita" },
+            { "name": "blender", "classic": true }
+          ],
+          "apt": []
+        },
+        {
+          "id": "media",
+          "title": "Music & Media",
+          "icon": "🎵",
+          "audience": "Audio & Video",
+          "description": "Audio recording, sheet music, video editing & screen capture with Audacity, MuseScore, Kdenlive & OBS",
+          "snaps": [
+            { "name": "audacity" },
+            { "name": "musescore" },
+            { "name": "kdenlive" },
+            { "name": "obs-studio" }
+          ],
+          "apt": []
+        }
+      ]
+    },
+    {
+      "id": "legacy",
+      "title": "Classic Edubuntu Metapackages (Debian)",
+      "description": "Traditional Ubuntu archive metapackages for labs that standardize on classic .deb bundles.",
+      "collapsed": true,
+      "bundles": [
+        {
+          "id": "legacy-preschool",
+          "title": "Preschool (Classic)",
+          "icon": "📦",
+          "audience": "Debian Meta",
+          "description": "Traditional ubuntu-edu-preschool archive metapackage",
+          "snaps": [],
+          "apt": ["ubuntu-edu-preschool"]
+        },
+        {
+          "id": "legacy-primary",
+          "title": "Elementary (Classic)",
+          "icon": "📦",
+          "audience": "Debian Meta",
+          "description": "Traditional ubuntu-edu-primary archive metapackage",
+          "snaps": [],
+          "apt": ["ubuntu-edu-primary"]
+        },
+        {
+          "id": "legacy-secondary",
+          "title": "High School (Classic)",
+          "icon": "📦",
+          "audience": "Debian Meta",
+          "description": "Traditional ubuntu-edu-secondary archive metapackage",
+          "snaps": [],
+          "apt": ["ubuntu-edu-secondary"]
+        },
+        {
+          "id": "legacy-tertiary",
+          "title": "University (Classic)",
+          "icon": "📦",
+          "audience": "Debian Meta",
+          "description": "Traditional ubuntu-edu-tertiary archive metapackage",
+          "snaps": [],
+          "apt": ["ubuntu-edu-tertiary"]
+        }
+      ]
+    }
+  ]
+}
